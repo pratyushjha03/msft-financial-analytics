@@ -1,0 +1,80 @@
+statement,fiscal_year,line_item,amount_usd_millions
+income_statement,FY2024,Revenue,245122
+income_statement,FY2024,Cost of Revenue,74114
+income_statement,FY2024,Gross Profit,171008
+income_statement,FY2024,Operating income,109433
+income_statement,FY2024,Net income,88136
+income_statement,FY2025,Revenue,281724
+income_statement,FY2025,Cost of Revenue,87831
+income_statement,FY2025,Gross Profit,193893
+income_statement,FY2025,Operating income,128528
+income_statement,FY2025,Net income,101832
+income_statement,FY2026,Revenue,331839
+income_statement,FY2026,Cost of Revenue,106374
+income_statement,FY2026,Gross Profit,225465
+income_statement,FY2026,Operating income,155237
+income_statement,FY2026,Net income,133749
+balance_sheet,FY2025,Cash and Cash Equivalents,30242
+balance_sheet,FY2025,Short-term Investments,64323
+balance_sheet,FY2025,Accounts Receivable,69905
+balance_sheet,FY2025,Inventories,938
+balance_sheet,FY2025,Other Current Assets,25723
+balance_sheet,FY2025,Total Current Assets,191131
+balance_sheet,FY2025,Property and Equipment,204966
+balance_sheet,FY2025,Operating Lease Right-of-use Assets,24823
+balance_sheet,FY2025,Equity and Other Investments,15405
+balance_sheet,FY2025,Goodwill,119509
+balance_sheet,FY2025,Intangible Assets,22604
+balance_sheet,FY2025,Other Long-term Assets,40565
+balance_sheet,FY2025,Total Assets,619003
+balance_sheet,FY2025,Accounts Payable,27724
+balance_sheet,FY2025,Current Portion of Long-term Debt,2999
+balance_sheet,FY2025,Accrued Compensation,13709
+balance_sheet,FY2025,Short-term Income Taxes,7211
+balance_sheet,FY2025,Short-term Unearned Revenue,64555
+balance_sheet,FY2025,Other Current Liabilities,25020
+balance_sheet,FY2025,Total Current Liabilities,141218
+balance_sheet,FY2025,Long-term Debt,40152
+balance_sheet,FY2025,Long-term Income Taxes,25986
+balance_sheet,FY2025,Long-term Unearned Revenue,2710
+balance_sheet,FY2025,Deferred Income Taxes,2835
+balance_sheet,FY2025,Operating Lease Liabilities,17437
+balance_sheet,FY2025,Other Long-term Liabilities,45186
+balance_sheet,FY2025,Total Liabilities,275524
+balance_sheet,FY2025,Common Stock and Paid-in Capital,109095
+balance_sheet,FY2025,Retained Earnings,237731
+balance_sheet,FY2025,Accumulated Other Comprehensive Loss,-3347
+balance_sheet,FY2025,Total Stockholders' Equity,343479
+balance_sheet,FY2025,Total Liabilities and Stockholders' Equity,619003
+balance_sheet,FY2026,Cash and Cash Equivalents,20935
+balance_sheet,FY2026,Short-term Investments,55908
+balance_sheet,FY2026,Accounts Receivable,80876
+balance_sheet,FY2026,Inventories,1397
+balance_sheet,FY2026,Other Current Assets,48594
+balance_sheet,FY2026,Total Current Assets,207710
+balance_sheet,FY2026,Property and Equipment,313076
+balance_sheet,FY2026,Operating Lease Right-of-use Assets,24177
+balance_sheet,FY2026,Equity and Other Investments,36348
+balance_sheet,FY2026,Goodwill,119651
+balance_sheet,FY2026,Intangible Assets,18609
+balance_sheet,FY2026,Other Long-term Assets,38805
+balance_sheet,FY2026,Total Assets,758376
+balance_sheet,FY2026,Accounts Payable,42416
+balance_sheet,FY2026,Current Portion of Long-term Debt,9227
+balance_sheet,FY2026,Accrued Compensation,14945
+balance_sheet,FY2026,Short-term Income Taxes,2534
+balance_sheet,FY2026,Short-term Unearned Revenue,72965
+balance_sheet,FY2026,Other Current Liabilities,26738
+balance_sheet,FY2026,Total Current Liabilities,168825
+balance_sheet,FY2026,Long-term Debt,31067
+balance_sheet,FY2026,Long-term Income Taxes,28647
+balance_sheet,FY2026,Long-term Unearned Revenue,2747
+balance_sheet,FY2026,Deferred Income Taxes,3054
+balance_sheet,FY2026,Operating Lease Liabilities,16532
+balance_sheet,FY2026,Other Long-term Liabilities,65117
+balance_sheet,FY2026,Total Liabilities,315989
+balance_sheet,FY2026,Common Stock and Paid-in Capital,117406
+balance_sheet,FY2026,Retained Earnings,328265
+balance_sheet,FY2026,Accumulated Other Comprehensive Loss,-3284
+balance_sheet,FY2026,Total Stockholders' Equity,442387
+balance_sheet,FY2026,Total Liabilities and Stockholders' Equity,758376
